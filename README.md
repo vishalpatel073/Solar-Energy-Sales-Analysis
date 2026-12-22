@@ -1,4 +1,4 @@
-<img width="2720" height="1530" alt="Gemini_Generated_Image_e12du0e12du0e12d (4)" src="https://github.com/user-attachments/assets/cdf275af-4901-446c-92c7-3ac77078aca0" /><img width="2720" height="1530" alt="Gemini_Generated_Image_e12du0e12du0e12d (3)" src="https://github.com/user-attachments/assets/d374c33b-d139-44ef-ad9a-5838355f8a0a" /># Solar-energy-sales-analysis
+# Solar-energy-sales-analysis
 
 End-to-end Solar Energy Sales &amp; Business Performance Analysis Using Python, Pandas, Excel And Power Bi.
 
