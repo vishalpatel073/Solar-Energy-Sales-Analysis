@@ -1,2 +1,52 @@
-# Solar-Energy-Sales-Analysis
-End-To-End Solar Energy Sales &amp; Business Performance Analysis Using Python, Pandas, Excel And Power BI.
+# Solar-energy-sales-analysis
+
+End-to-end Solar Energy Sales &amp; Business Performance Analysis Using Python, Pandas, Excel And Power Bi.
+
+# ☀️ Solar Energy Sales & Business Performance Analysis
+
+## 📊 Project Overview
+An End-to-end Data Analytics Project Focused On Analyzing Solar Energy Sales, Profitability, Customer Performance And Regional Business Trends.
+
+## 🛠️ Tools Used
+- Python
+- Pandas
+- Microsoft Excel
+- Power Bi
+
+## 📈 Key Performance Indicators
+
+| Kpi | Value |
+|---|---:|
+| Total Sales | ₹301.27 Cr |
+| Total Profit | ₹74.84 Cr |
+| Total Quantity | 64k |
+| Total Orders | 5,000 |
+| Total Customers | 800 |
+| Profit Margin | 24.84% |
+
+## 📑 Dashboard Pages
+- Landing Page
+- Summary
+- Products
+- Customers
+- Stores & Channels
+
+## 🔍 Key Insights
+- Inverters Contribute 43.6% Of Total Sales.
+- Gujarat Is The Leading State By Revenue.
+- Distributors Are The Largest Sales Channel.
+- VIP Buyers Contribute 50.8% Of Total Revenue.
+- String Inverter 10kw Is The Highest-revenue Product.
+
+## 🎯 Project Objectives
+- Analyze Sales And Profitability.
+- Identify Top-performing Products.
+- Evaluate Customer Segments.
+- Analyze Regional Performance.
+- Track Monthly Sales Trends.
+
+## 📂 Dataset
+Self-created Dataset For Educational And Portfolio Purposes.
+
+## 🚀 Conclusion
+This Project Demonstrates Data Cleaning, Exploratory Data Analysis, Kpi Development And Interactive Power Bi Dashboard Creation.
