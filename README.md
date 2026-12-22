@@ -1,4 +1,4 @@
-# Solar-energy-sales-analysis
+<img width="2720" height="1530" alt="Gemini_Generated_Image_e12du0e12du0e12d (4)" src="https://github.com/user-attachments/assets/cdf275af-4901-446c-92c7-3ac77078aca0" /><img width="2720" height="1530" alt="Gemini_Generated_Image_e12du0e12du0e12d (3)" src="https://github.com/user-attachments/assets/d374c33b-d139-44ef-ad9a-5838355f8a0a" /># Solar-energy-sales-analysis
 
 End-to-end Solar Energy Sales &amp; Business Performance Analysis Using Python, Pandas, Excel And Power Bi.
 
@@ -30,16 +30,20 @@ An End-to-end Data Analytics Project Focused On Analyzing Solar Energy Sales, Pr
 <img width="2720" height="1530" alt="Gemini_Generated_Image_e12du0e12du0e12d" src="https://github.com/user-attachments/assets/662b59be-3a06-469c-98ea-da61e6936199" />
 
 ### 📊 Summary Dashboard
-![Summary](Dashboard_Screenshots/Summary.png)
+<img width="2720" height="1530" alt="Gemini_Generated_Image_e12du0e12du0e12d (1)" src="https://github.com/user-attachments/assets/14b513e4-02a1-475e-ae9d-9d20761f8850" />
+
 
 ### 📦 Product Analysis
-![Products](Dashboard_Screenshots/Products.png)
+<img width="2720" height="1530" alt="Gemini_Generated_Image_e12du0e12du0e12d (2)" src="https://github.com/user-attachments/assets/5c3c4fd5-9f19-435b-ba24-5ac6801dadb3" />
+
 
 ### 👥 Customer Analysis
-![Customers](Dashboard_Screenshots/Customers.png)
+<img width="2720" height="1530" alt="Gemini_Generated_Image_e12du0e12du0e12d (3)" src="https://github.com/user-attachments/assets/188a1f97-ed8e-447c-9420-55b0eb45aa40" />
+
 
 ### 🏪 Stores & Channels Analysis
-![Stores and Channels](Dashboard_Screenshots/Stores_Channels.png)
+<img width="2720" height="1530" alt="Gemini_Generated_Image_e12du0e12du0e12d (4)" src="https://github.com/user-attachments/assets/728b5c60-be7b-4f2c-bc75-ce17008ca036" />
+
 
 ## 🔍 Key Insights
 - Inverters Contribute 43.6% Of Total Sales.
