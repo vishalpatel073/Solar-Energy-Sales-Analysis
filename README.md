@@ -24,12 +24,22 @@ An End-to-end Data Analytics Project Focused On Analyzing Solar Energy Sales, Pr
 | Total Customers | 800 |
 | Profit Margin | 24.84% |
 
-## 📑 Dashboard Pages
-- Landing Page
-- Summary
-- Products
-- Customers
-- Stores & Channels
+## 📸 Power BI Dashboard Preview
+
+### 🏠 Landing Page
+![Landing Page](Dashboard_Screenshots/Landing_Page.png)
+
+### 📊 Summary Dashboard
+![Summary](Dashboard_Screenshots/Summary.png)
+
+### 📦 Product Analysis
+![Products](Dashboard_Screenshots/Products.png)
+
+### 👥 Customer Analysis
+![Customers](Dashboard_Screenshots/Customers.png)
+
+### 🏪 Stores & Channels Analysis
+![Stores and Channels](Dashboard_Screenshots/Stores_Channels.png)
 
 ## 🔍 Key Insights
 - Inverters Contribute 43.6% Of Total Sales.
