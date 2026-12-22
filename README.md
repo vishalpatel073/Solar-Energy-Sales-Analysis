@@ -27,7 +27,7 @@ An End-to-end Data Analytics Project Focused On Analyzing Solar Energy Sales, Pr
 ## 📸 Power BI Dashboard Preview
 
 ### 🏠 Landing Page
-![Landing Page](Dashboard_Screenshots/Landing_Page.png)
+<img width="2720" height="1530" alt="Gemini_Generated_Image_e12du0e12du0e12d" src="https://github.com/user-attachments/assets/662b59be-3a06-469c-98ea-da61e6936199" />
 
 ### 📊 Summary Dashboard
 ![Summary](Dashboard_Screenshots/Summary.png)
