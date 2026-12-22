@@ -1,0 +1,22 @@
+Solar-energy-sales-analysis/
+│
+├── Dataset/
+│   └── Solar_sales_data.xlsx
+│
+├── Python/
+│   └── Data_analysis.ipynb
+│
+├── Power Bi/
+│   └── Solar_energy_dashboard.pbix
+│
+├── Dashboard Screenshots/
+│   ├── Landing_page.png
+│   ├── Summary.png
+│   ├── Products.png
+│   ├── Customers.png
+│   └── Stores_channels.png
+│
+└── Readme.md
+
+Github Topics:
+Power-bi Python Pandas Excel Data-analytics Data-visualization Solar-energy Business-intelligence
